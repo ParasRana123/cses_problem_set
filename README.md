@@ -1,3 +1,16 @@
-# CSES Problemset
+# CSES Problemset Solutions in C++
+In In this Repo I will be solving all the CSES Problem Set problems using C++.
 
-- Solving the entire CSES problemset
+## CSES Topics:
+1. Introductory Problems: 12/24
+2. Sorting and Searching: 4/35
+3. Dynamic Programming: 4/23
+4. Range Queries: 1/25
+5. Mathematics: 1/37
+6. Sliding Window Problems: 1/11
+
+Total Solved: 23/400 (will be solving and keep updating here)
+
+## Acknowledgements
+Problem Set Link: https://cses.fi/problemset/
+CSES ID: https://cses.fi/user/394696

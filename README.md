@@ -7,10 +7,11 @@ In In this Repo I will be solving all the CSES Problem Set problems using C++.
 3. Dynamic Programming: 4/23
 4. Range Queries: 1/25
 5. Mathematics: 1/37
+6. String Algorithms: 2/21
 6. Sliding Window Problems: 1/11
 
-Total Solved: 23/400 (will be solving and keep updating here)
+Total Solved: 25/400 (will be solving and keep updating here)
 
 ## Acknowledgements
-Problem Set Link: https://cses.fi/problemset/
-CSES ID: https://cses.fi/user/394696
+- Problem Set Link: https://cses.fi/problemset/
+- CSES ID: https://cses.fi/user/394696
